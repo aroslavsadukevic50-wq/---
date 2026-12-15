@@ -1,0 +1,1 @@
+console.log("1. Скрипт order.js выполнился");
